@@ -1,0 +1,13 @@
+
+# Maven build files
+target/
+
+# Java compiled files
+*.class
+
+# Local database credentials
+application-local.properties
+.env
+
+# Log files
+*.log
